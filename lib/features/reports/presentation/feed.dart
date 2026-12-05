@@ -106,7 +106,7 @@ class Overview extends StatelessWidget {
                   (
                     Icons.handyman_outlined,
                     'In progress',
-                    '${reports.where((r) => r.progress > 0 && r.progress < 100 && r.disposition == 'Active').length}',
+                    '${reports.where((r) => r.status == 'In progress' && r.disposition == 'Active').length}',
                   ),
                   (
                     Icons.task_alt,
